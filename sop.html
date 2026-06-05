@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOP — Box Chargeback Ops Kit</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main class="shell narrow">
+    <a class="back" href="index.html">← Back to ops kit</a>
+    <section class="card">
+      <p class="eyebrow">Pack station SOP</p>
+      <h1>Scan-first wrong-box prevention SOP</h1>
+      <p class="lede">One order. One box. One label. Almost zero judgment at the station.</p>
+    </section>
+
+    <section class="card">
+      <h2>Standard pack flow</h2>
+      <ol>
+        <li>Scan tote / order.</li>
+        <li>Scan item(s).</li>
+        <li>System presents the approved box and one fallback.</li>
+        <li>Scan chosen carton or mailer SKU.</li>
+        <li>Place items directly into final pack.</li>
+        <li>Add standard dunnage for that customer / order pattern.</li>
+        <li>Seal.</li>
+        <li>Verify weight and dimension check if available.</li>
+        <li>Print label only after validation passes.</li>
+        <li>Apply label and move order out.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Hard rules</h2>
+      <ul>
+        <li>No giant free-pick carton list.</li>
+        <li>No label print before carton confirmation.</li>
+        <li>No non-approved box without reason code.</li>
+        <li>No two live orders open at the same station.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Required override reasons</h2>
+      <div class="checklist two-col">
+        <div>item did not fit</div><div>approved box out of stock</div>
+        <div>fragile / protection needed</div><div>multi-item order changed geometry</div>
+        <div>system recommendation wrong</div><div>supervisor-directed substitution</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Data to capture</h2>
+      <ul>
+        <li>who packed</li>
+        <li>pack station</li>
+        <li>selected box SKU and dimensions</li>
+        <li>approved box SKU and dimensions</li>
+        <li>override reason</li>
+        <li>scale weight</li>
+        <li>final measured dimensions if available</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
